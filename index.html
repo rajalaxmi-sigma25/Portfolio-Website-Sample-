@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Richa | Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ═══════════ LOADER ═══════════ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <svg class="loader-ring" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="42" class="loader-track"/>
+        <circle cx="50" cy="50" r="42" class="loader-fill"/>
+      </svg>
+      <span class="loader-text">RS</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ CURSOR ═══════════ -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ═══════════ SCROLL PROGRESS ═══════════ -->
+  <div id="scroll-progress"></div>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">RAJALAXMI<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">
+          <i class="fas fa-sun" id="themeIcon"></i>
+        </button>
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section id="home" class="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div class="hero-container">
+      <!-- Profile Image -->
+      <div class="hero-image-wrap" id="heroImageWrap">
+        <div class="image-ring ring-1"></div>
+        <div class="image-ring ring-2"></div>
+        <div class="image-ring ring-3"></div>
+        <div class="hero-img-box" id="heroImgBox">
+          <img
+            src="/imagejpeg.jpeg"
+            alt="Richa"
+            class="hero-img"
+            id="heroImg"
+          />
+          <div class="img-glow"></div>
+        </div>
+      </div>
+
+      <!-- Hero Text -->
+      <div class="hero-text" data-reveal="right">
+        <p class="hero-greeting">Hello, World! 👋</p>
+        <h1 class="hero-title">Hi, It's <span class="accent">Richa</span></h1>
+        <h2 class="hero-subtitle">
+          I'm a <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
+        </h2>
+        <p class="hero-desc">
+          Passionate about crafting pixel-perfect digital experiences with modern technologies.
+          Turning ideas into elegant, functional web solutions.
+        </p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn btn-primary">
+            <span>Hire Me</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#" class="btn btn-outline" download>
+            <span>Download CV</span>
+            <i class="fas fa-download"></i>
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a href="#" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon" title="X/Twitter"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ═══════════ SERVICES ═══════════ -->
+  <section id="services" class="section services-section">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <span class="section-tag">What I Do</span>
+        <h2 class="section-title">My <span class="accent">Services</span></h2>
+        <p class="section-desc">Delivering end-to-end digital solutions crafted with precision and passion.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-reveal="up" data-delay="0">
+          <div class="service-icon-wrap"><i class="fas fa-palette"></i></div>
+          <h3>UI Design</h3>
+          <p>Creating visually stunning, user-centric interfaces that balance beauty with seamless usability.</p>
+          <div class="card-glow"></div>
+          <div class="card-border"></div>
+        </div>
+        <div class="service-card" data-reveal="up" data-delay="100">
+          <div class="service-icon-wrap"><i class="fas fa-code"></i></div>
+          <h3>Frontend Development</h3>
+          <p>Building responsive, performant web applications with modern frameworks and clean architecture.</p>
+          <div class="card-glow"></div>
+          <div class="card-border"></div>
+        </div>
+        <div class="service-card" data-reveal="up" data-delay="200">
+          <div class="service-icon-wrap"><i class="fas fa-server"></i></div>
+          <h3>Backend Development</h3>
+          <p>Developing robust server-side logic, APIs, and database architectures for scalable applications.</p>
+          <div class="card-glow"></div>
+          <div class="card-border"></div>
+        </div>
+        <div class="service-card" data-reveal="up" data-delay="300">
+          <div class="service-icon-wrap"><i class="fas fa-brain"></i></div>
+          <h3>AI/ML Projects</h3>
+          <p>Implementing intelligent algorithms and machine learning models to solve complex real-world problems.</p>
+          <div class="card-glow"></div>
+          <div class="card-border"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SKILLS ═══════════ -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <span class="section-tag">My Expertise</span>
+        <h2 class="section-title">Tech <span class="accent">Skills</span></h2>
+        <p class="section-desc">A curated toolkit refined through real-world projects and continuous learning.</p>
+      </div>
+      <div class="skills-wrapper">
+        <div class="skills-grid" data-reveal="left">
+          <div class="skill-item" data-percent="92">
+            <div class="skill-info"><span>HTML5</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target:92%"></div></div>
+          </div>
+          <div class="skill-item" data-percent="88">
+            <div class="skill-info"><span>CSS3 / SASS</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target:88%"></div></div>
+          </div>
+          <div class="skill-item" data-percent="85">
+            <div class="skill-info"><span>JavaScript</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target:85%"></div></div>
+          </div>
+          <div class="skill-item" data-percent="78">
+            <div class="skill-info"><span>React.js</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target:78%"></div></div>
+          </div>
+          <div class="skill-item" data-percent="80">
+            <div class="skill-info"><span>Python</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target:80%"></div></div>
+          </div>
+          <div class="skill-item" data-percent="70">
+            <div class="skill-info"><span>AI / ML</span><span class="skill-pct">0%</span></div>
+            <div class="skill-bar"><div class="skill-fill" style="--target:70%"></div></div>
+          </div>
+        </div>
+        <div class="skills-badges" data-reveal="right">
+          <div class="badge-grid">
+            <div class="tech-badge"><i class="fab fa-html5"></i><span>HTML5</span></div>
+            <div class="tech-badge"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+            <div class="tech-badge"><i class="fab fa-js"></i><span>JavaScript</span></div>
+            <div class="tech-badge"><i class="fab fa-react"></i><span>React</span></div>
+            <div class="tech-badge"><i class="fab fa-python"></i><span>Python</span></div>
+            <div class="tech-badge"><i class="fas fa-database"></i><span>MySQL</span></div>
+            <div class="tech-badge"><i class="fab fa-git-alt"></i><span>Git</span></div>
+            <div class="tech-badge"><i class="fas fa-robot"></i><span>AI/ML</span></div>
+            <div class="tech-badge"><i class="fab fa-figma"></i><span>Figma</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ EDUCATION ═══════════ -->
+  <section id="education" class="section timeline-section">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Edu<span class="accent">cation</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item" data-reveal="left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2021 – 2025</span>
+            <h3>BSc in Computer Science</h3>
+            <h4>SBR Govt. Women's College</h4>
+            <p>Specialized in AI/ML and Web Technologies. CGPA: 8.7/10. Active member of the Coding Club and Tech Fest organizer.</p>
+            <div class="timeline-tags">
+              <span>AI/ML</span><span>Web Dev</span><span>DSA</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item" data-reveal="right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2022 – 2024</span>
+            <h3>Higher Secondary Education</h3>
+            <h4>Odisha Adarsha Vidhyalaya</h4>
+            <p>Science stream . Scored 80% in board examinations.</p>
+            <div class="timeline-tags">
+              <span>Physics</span><span>Maths</span><span>Chem</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item" data-reveal="left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2020 – 2022</span>
+            <h3>Secondary Education</h3>
+            <h4>OAV School</h4>
+            <p>Completed 10th grade with 94% marks. School topper in SST and Odia subjects.</p>
+            <div class="timeline-tags">
+              <span>Science</span><span>Maths</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ EXPERIENCE ═══════════ -->
+  <section id="experience" class="section timeline-section exp-section">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <span class="section-tag">Work History</span>
+        <h2 class="section-title">Experi<span class="accent">ence</span></h2>
+      </div>
+      <div class="timeline timeline-right">
+        <div class="timeline-item" data-reveal="right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2024 – Present</span>
+            <h3>Frontend Developer Intern</h3>
+            <h4>TechNova Solutions Pvt. Ltd.</h4>
+            <p>Developed responsive UI components using React.js. Improved page load speed by 40% through code optimization and lazy loading strategies.</p>
+            <div class="timeline-tags">
+              <span>React</span><span>Tailwind</span><span>REST API</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item" data-reveal="left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2023</span>
+            <h3>UI/UX Design Intern</h3>
+            <h4>PixelCraft Studios</h4>
+            <p>Designed wireframes, prototypes and final UI for 3 client projects. Collaborated with developers to ensure pixel-perfect implementation.</p>
+            <div class="timeline-tags">
+              <span>Figma</span><span>Adobe XD</span><span>UI Design</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item" data-reveal="right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2022</span>
+            <h3>AI/ML Research Assistant</h3>
+            <h4>University Research Lab</h4>
+            <p>Assisted in training NLP models for sentiment analysis. Published a paper on Deep Learning approaches to text classification.</p>
+            <div class="timeline-tags">
+              <span>Python</span><span>TensorFlow</span><span>NLP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ TESTIMONIALS ═══════════ -->
+  <section id="testimonials" class="section testimonials-section">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <span class="section-tag">Kind Words</span>
+        <h2 class="section-title">Testi<span class="accent">monials</span></h2>
+      </div>
+      <div class="testimonial-slider" data-reveal="up">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card active">
+            <div class="t-avatar-ring">
+              <img src="/1women.webp" alt="Alex" class="t-avatar"/>
+            </div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"Richa delivered an outstanding UI redesign for our platform. Her attention to detail and creative solutions exceeded our expectations completely."</p>
+            <h4 class="t-name">Alex Johnson</h4>
+            <span class="t-role">CEO, TechNova</span>
+          </div>
+          <div class="testimonial-card">
+            <div class="t-avatar-ring">
+              <img src="/2women.webp" alt="Priya" class="t-avatar"/>
+            </div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"An incredibly talented developer with a sharp eye for design. Richa's work on our frontend transformed the user experience dramatically."</p>
+            <h4 class="t-name">Priya Sharma</h4>
+            <span class="t-role">Product Lead, PixelCraft</span>
+          </div>
+          <div class="testimonial-card">
+            <div class="t-avatar-ring">
+              <img src="/3women.webp" alt="Marcus" class="t-avatar"/>
+            </div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"Richa's AI/ML integration was seamless. She bridged the gap between data science and frontend flawlessly — truly a full-stack talent."</p>
+            <h4 class="t-name">Marcus Lee</h4>
+            <span class="t-role">CTO, DataVerse</span>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACT ═══════════ -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header" data-reveal="up">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's <span class="accent">Connect</span></h2>
+        <p class="section-desc">Have a project in mind? Let's build something extraordinary together.</p>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info" data-reveal="left">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p>richa@example.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 907875253</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Location</h4>
+              <p>Odisha,Ganjam India</p>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon" title="X"><i class="fab fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" data-reveal="right" novalidate>
+          <div class="form-group">
+            <input type="text" id="name" name="name" required autocomplete="off"/>
+            <label for="name">Your Name</label>
+            <span class="form-error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" required autocomplete="off"/>
+            <label for="email">Your Email</label>
+            <span class="form-error" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <input type="text" id="subject" name="subject" required autocomplete="off"/>
+            <label for="subject">Subject</label>
+            <span class="form-error" id="subjectError"></span>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <label for="message">Your Message</label>
+            <span class="form-error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i> Message sent successfully!
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; Built with <span class="accent">♥</span> by <strong>Richa</strong> &copy; 2026</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
